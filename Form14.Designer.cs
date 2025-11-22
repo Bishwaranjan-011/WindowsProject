@@ -1,0 +1,217 @@
+﻿namespace WindowsProject
+{
+    partial class Form14
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            label5 = new Label();
+            label6 = new Label();
+            textBox1 = new TextBox();
+            textBox2 = new TextBox();
+            textBox3 = new TextBox();
+            textBox4 = new TextBox();
+            checkBox1 = new CheckBox();
+            btnNext = new Button();
+            btnClose = new Button();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Snap ITC", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(40, 3);
+            label1.Name = "label1";
+            label1.Size = new Size(263, 31);
+            label1.TabIndex = 0;
+            label1.Text = "Employee Details";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.Lime;
+            label2.Location = new Point(20, 48);
+            label2.Name = "label2";
+            label2.Size = new Size(51, 25);
+            label2.TabIndex = 1;
+            label2.Text = "Eno:";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.Lime;
+            label3.Location = new Point(20, 209);
+            label3.Name = "label3";
+            label3.Size = new Size(72, 25);
+            label3.TabIndex = 2;
+            label3.Text = "Status:";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.Lime;
+            label4.Location = new Point(20, 167);
+            label4.Name = "label4";
+            label4.Size = new Size(72, 25);
+            label4.TabIndex = 3;
+            label4.Text = "Salary:";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.Lime;
+            label5.Location = new Point(20, 125);
+            label5.Name = "label5";
+            label5.Size = new Size(49, 25);
+            label5.TabIndex = 4;
+            label5.Text = "Job:";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.Lime;
+            label6.Location = new Point(20, 85);
+            label6.Name = "label6";
+            label6.Size = new Size(76, 25);
+            label6.TabIndex = 5;
+            label6.Text = "Ename:";
+            // 
+            // textBox1
+            // 
+            textBox1.BackColor = SystemColors.Info;
+            textBox1.Location = new Point(122, 45);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(196, 33);
+            textBox1.TabIndex = 6;
+            // 
+            // textBox2
+            // 
+            textBox2.BackColor = SystemColors.Info;
+            textBox2.Location = new Point(122, 82);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(196, 33);
+            textBox2.TabIndex = 7;
+            // 
+            // textBox3
+            // 
+            textBox3.BackColor = SystemColors.Info;
+            textBox3.Location = new Point(122, 122);
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(196, 33);
+            textBox3.TabIndex = 8;
+            // 
+            // textBox4
+            // 
+            textBox4.BackColor = SystemColors.Info;
+            textBox4.Location = new Point(122, 164);
+            textBox4.Name = "textBox4";
+            textBox4.Size = new Size(196, 33);
+            textBox4.TabIndex = 9;
+            // 
+            // checkBox1
+            // 
+            checkBox1.AutoSize = true;
+            checkBox1.Location = new Point(122, 215);
+            checkBox1.Name = "checkBox1";
+            checkBox1.Size = new Size(15, 14);
+            checkBox1.TabIndex = 10;
+            checkBox1.UseVisualStyleBackColor = true;
+            // 
+            // btnNext
+            // 
+            btnNext.BackColor = SystemColors.ActiveCaption;
+            btnNext.Location = new Point(71, 253);
+            btnNext.Name = "btnNext";
+            btnNext.Size = new Size(91, 34);
+            btnNext.TabIndex = 11;
+            btnNext.Text = "Next";
+            btnNext.UseVisualStyleBackColor = false;
+            btnNext.Click += btnNext_Click;
+            // 
+            // btnClose
+            // 
+            btnClose.BackColor = SystemColors.ActiveCaption;
+            btnClose.Location = new Point(186, 253);
+            btnClose.Name = "btnClose";
+            btnClose.Size = new Size(91, 34);
+            btnClose.TabIndex = 12;
+            btnClose.Text = "Close";
+            btnClose.UseVisualStyleBackColor = false;
+            btnClose.Click += btnClose_Click;
+            // 
+            // Form14
+            // 
+            AutoScaleDimensions = new SizeF(11F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(344, 300);
+            Controls.Add(btnClose);
+            Controls.Add(btnNext);
+            Controls.Add(checkBox1);
+            Controls.Add(textBox4);
+            Controls.Add(textBox3);
+            Controls.Add(textBox2);
+            Controls.Add(textBox1);
+            Controls.Add(label6);
+            Controls.Add(label5);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Margin = new Padding(5);
+            Name = "Form14";
+            Text = "Form14";
+            Load += Form14_Load;
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label label1;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private Label label5;
+        private Label label6;
+        private TextBox textBox1;
+        private TextBox textBox2;
+        private TextBox textBox3;
+        private TextBox textBox4;
+        private CheckBox checkBox1;
+        private Button btnNext;
+        private Button btnClose;
+    }
+}
